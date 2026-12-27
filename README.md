@@ -59,6 +59,10 @@ Create a manager with `lifecycle.New()`, register hooks with `OnShutdown`, then 
 
 On Linux with Go 1.25 or later and a C compiler for the race detector, run `go vet ./...` and `go test -race ./...`. The signal test sends SIGUSR1 only to its own test process.
 
+## How it was built
+
+The owner designed the packages and directed AI coding agents to write most of the code. The CI checks (gofmt, `go vet`, race-enabled tests and `govulncheck`) gate every change.
+
 ## Attribution
 
 The resilience package adapts unpublished code by the same author (2025). The lifecycle implementation and tests come from other unpublished code by the same author (2024-2026). Both MIT notices are retained in [LICENSE](LICENSE).
