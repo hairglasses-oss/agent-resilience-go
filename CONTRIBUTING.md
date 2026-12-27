@@ -5,7 +5,7 @@ replies may take a few days.
 
 ## Development setup
 
-Requirements: Go 1.25 or newer. The module has no third-party dependencies.
+Requirements: Go 1.26 or newer. The module has no third-party dependencies.
 
 Run these checks before opening a pull request:
 

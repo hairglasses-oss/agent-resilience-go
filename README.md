@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/hairglasses-oss/agent-resilience-go/actions/workflows/ci.yml/badge.svg)](https://github.com/hairglasses-oss/agent-resilience-go/actions/workflows/ci.yml)
 
-Two Go 1.25 packages for long-running services. Both use only the standard library.
+Two Go 1.26 packages for long-running services. Both use only the standard library.
 
 - `github.com/hairglasses-oss/agent-resilience-go/resilience` provides a circuit breaker, a registry of named breakers and cancellable retries.
 - `github.com/hairglasses-oss/agent-resilience-go/lifecycle` runs a service with signal handling and reverse-order shutdown hooks.
@@ -57,7 +57,7 @@ Create a manager with `lifecycle.New()`, register hooks with `OnShutdown`, then 
 
 ## Verify
 
-On Linux with Go 1.25 or later and a C compiler for the race detector, run `go vet ./...` and `go test -race ./...`. The signal test sends SIGUSR1 only to its own test process.
+On Linux with Go 1.26 or later and a C compiler for the race detector, run `go vet ./...` and `go test -race ./...`. The signal test sends SIGUSR1 only to its own test process.
 
 ## How it was built
 
